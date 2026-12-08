@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" width="820" height="430" role="img" aria-label="uv-ncu terminal demo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect x="12" y="10" width="796" height="404" rx="12" fill="url(#bg)" stroke="#30363d" stroke-width="1.5" filter="url(#shadow)"/>
+  <!-- Window bar -->
+  <rect x="12" y="10" width="796" height="36" rx="12" fill="#21262d"/>
+  <rect x="12" y="34" width="796" height="12" fill="#21262d"/>
+  <circle cx="36" cy="28" r="6" fill="#ff5f56"/>
+  <circle cx="56" cy="28" r="6" fill="#ffbd2e"/>
+  <circle cx="76" cy="28" r="6" fill="#27c93f"/>
+  <text x="410" y="32" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">uv-ncu — pyproject.toml</text>
+
+  <!-- Terminal text -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14">
+    <text x="34" y="76" fill="#58a6ff">$</text>
+    <text x="50" y="76" fill="#e6edf3" font-weight="600">uvx uv-ncu -i</text>
+
+    <text x="34" y="110" fill="#8b949e">[dependencies]</text>
+
+    <text x="46" y="136" fill="#8b949e">[1]</text>
+    <text x="82" y="136" fill="#e6edf3" font-weight="600">fastapi</text>
+    <text x="200" y="136" fill="#8b949e">&gt;=0.115.0</text>
+    <text x="305" y="136" fill="#e6edf3">-&gt;</text>
+    <text x="336" y="136" fill="#39c5cf">&gt;=0.128.0</text>
+    <text x="456" y="136" fill="#39c5cf">minor</text>
+    <text x="546" y="136" fill="#8b949e">12d</text>
+
+    <text x="46" y="162" fill="#8b949e">[2]</text>
+    <text x="82" y="162" fill="#e6edf3" font-weight="600">pydantic</text>
+    <text x="200" y="162" fill="#8b949e">&gt;=2.9.0</text>
+    <text x="305" y="162" fill="#e6edf3">-&gt;</text>
+    <text x="336" y="162" fill="#3fb950">&gt;=2.9.4</text>
+    <text x="456" y="162" fill="#3fb950">patch</text>
+    <text x="546" y="162" fill="#8b949e">19d</text>
+
+    <text x="46" y="188" fill="#8b949e">[3]</text>
+    <text x="82" y="188" fill="#e6edf3" font-weight="600">httpx</text>
+    <text x="200" y="188" fill="#8b949e">&gt;=0.27.0</text>
+    <text x="305" y="188" fill="#e6edf3">-&gt;</text>
+    <text x="336" y="188" fill="#f85149">&gt;=1.0.2</text>
+    <text x="456" y="188" fill="#f85149">major</text>
+    <text x="546" y="188" fill="#8b949e">2mo</text>
+
+    <text x="34" y="224" fill="#8b949e">[group.dev]</text>
+
+    <text x="46" y="250" fill="#8b949e">[4]</text>
+    <text x="82" y="250" fill="#e6edf3" font-weight="600">ruff</text>
+    <text x="200" y="250" fill="#8b949e">&gt;=0.8.0</text>
+    <text x="305" y="250" fill="#e6edf3">-&gt;</text>
+    <text x="336" y="250" fill="#39c5cf">&gt;=0.14.3</text>
+    <text x="456" y="250" fill="#39c5cf">minor</text>
+    <text x="546" y="250" fill="#8b949e">5d</text>
+
+    <text x="46" y="276" fill="#8b949e">[5]</text>
+    <text x="82" y="276" fill="#e6edf3" font-weight="600">pytest</text>
+    <text x="200" y="276" fill="#8b949e">&gt;=8.3.0</text>
+    <text x="305" y="276" fill="#e6edf3">-&gt;</text>
+    <text x="336" y="276" fill="#3fb950">&gt;=8.3.5</text>
+    <text x="456" y="276" fill="#3fb950">patch</text>
+    <text x="546" y="276" fill="#8b949e">1mo</text>
+
+    <text x="34" y="316" fill="#d29922">Select upgrades: [a]ll (default), [m]inor+patch, [p]atch, indices (e.g. 1,3-5), or [q]uit</text>
+    <text x="34" y="342" fill="#e6edf3">Upgrade selection [a]: <tspan fill="#39c5cf" font-weight="600">m</tspan></text>
+
+    <text x="34" y="374" fill="#3fb950">Updated 4 dependency constraint(s) across 1 file(s). Comments &amp; formatting preserved.</text>
+    <text x="34" y="396" fill="#8b949e">Run `uv lock` or `uv sync` to update your lockfile and environment.</text>
+  </g>
+</svg>
